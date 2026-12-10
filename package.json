@@ -35,9 +35,9 @@
     "postpublish": "./scripts/waitForNpmPublish.ts && cd __tests__ && pnpm update-config-version"
   },
   "dependencies": {
-    "@eslint-react/kit": "5.30.6",
+    "@eslint-react/kit": "5.30.8",
     "@eslint/compat": "2.1.1",
-    "@next/eslint-plugin-next": "16.4.6",
+    "@next/eslint-plugin-next": "16.5.0",
     "@stylistic/eslint-plugin": "5.10.0",
     "@typescript-eslint/eslint-plugin": "8.74.0",
     "@typescript-eslint/parser": "8.74.0",
@@ -45,11 +45,11 @@
     "eslint-config-flat-gitignore": "2.4.0",
     "eslint-import-resolver-typescript": "4.4.5",
     "eslint-plugin-import-x": "4.18.1",
-    "eslint-plugin-jsx-a11y-x": "0.2.0",
-    "eslint-plugin-react-dom": "5.30.6",
+    "eslint-plugin-jsx-a11y-x": "0.2.1",
+    "eslint-plugin-react-dom": "5.30.8",
     "eslint-plugin-react-hooks": "7.1.1",
-    "eslint-plugin-react-jsx": "5.30.6",
-    "eslint-plugin-react-x": "5.30.6",
+    "eslint-plugin-react-jsx": "5.30.8",
+    "eslint-plugin-react-x": "5.30.8",
     "eslint-plugin-security": "4.2.1",
     "eslint-plugin-sonarjs": "4.2.3",
     "eslint-plugin-unicorn": "78.0.0",
@@ -62,7 +62,7 @@
   "devDependencies": {
     "@typescript-eslint/utils": "8.74.0",
     "eslint-config-upleveled": "11.0.3",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "prettier-plugin-embed": "0.8.2",
     "prettier-plugin-sql": "0.20.0",
     "stylelint": "17.16.0",
@@ -72,8 +72,8 @@
     "@types/node": ">=26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
     "typescript": "^6.0.3"
   },
   "engines": {
