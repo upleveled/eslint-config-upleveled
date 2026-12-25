@@ -38,7 +38,7 @@
     "@eslint-react/kit": "5.30.9",
     "@eslint/compat": "2.1.1",
     "@next/eslint-plugin-next": "16.5.3",
-    "@stylistic/eslint-plugin": "5.10.0",
+    "@stylistic/eslint-plugin": "6.1.0",
     "@typescript-eslint/eslint-plugin": "8.76.0",
     "@typescript-eslint/parser": "8.76.0",
     "comment-json": "5.0.0",
